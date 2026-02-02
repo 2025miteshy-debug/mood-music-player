@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Moodify • Feel Your Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>🎶 Moodify</h1>
+    <p class="subtitle">Music that understands your mood</p>
+
+    <div class="mood-cards">
+        <div class="card sad" onclick="setMood('sad')">
+            <span>😢</span>
+            <p>Sad</p>
+        </div>
+
+        <div class="card angry" onclick="setMood('angry')">
+            <span>😡</span>
+            <p>Angry</p>
+        </div>
+
+        <div class="card love" onclick="setMood('love')">
+            <span>❤️</span>
+            <p>Love</p>
+        </div>
+
+        <div class="card calm" onclick="setMood('calm')">
+            <span>😌</span>
+            <p>Calm</p>
+        </div>
+    </div>
+
+    <button id="muteBtn" onclick="toggleMute()">🔊 Sound On</button>
+
+    <div class="now-playing">
+        <div class="pulse"></div>
+        <p>Now Playing</p>
+    </div>
+</div>
+
+<audio id="bgMusic"></audio>
+<script src="script.js"></script>
+
+</body>
+</html>
